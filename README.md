@@ -25,9 +25,9 @@ It extracts job postings (title, company, location, posted date, skills) from a 
 - Visualizes results with bar plots, word clouds, heatmaps, and trend graphs
 
 ## 📊 Sample Visualizations
-![Bar Chart](images/skills_bar.png)
-![Word Cloud](images/wordcloud.png)
-![Heatmap](images/heatmap.png)
+![Bar Chart]
+![Word Cloud]
+![Heatmap]
 
 ## 📝 How to Run
 ```bash
